@@ -130,3 +130,7 @@ Start the interactive application.
 streamlit run app.py
 ```
 *This will open the Apple Leadership Insight conversational UI in your browser at `http://localhost:8501`.*
+
+
+---
+*Maintained by the original creator. Updated for automated project portfolio compilation.*
